@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_utc": "2026-11-01T16:00:20Z",
+  "updated_utc": "2026-12-02T06:52:58Z",
   "default_wfo": "MOB",
   "generation": {
     "source": "NOAA/NWS CWA FeatureServer + radar_catalog.json",
